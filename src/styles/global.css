@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Colors (allineati a beautyline-webapp) */
+  --color-primary: #DEA43E; /* Gold */
+  --color-secondary: #1A1A1A; /* Black */
+  --color-gold: #DEA43E;
+  --color-black: #1A1A1A;
+  --color-white: #FFFFFF;
+  --color-background: #FFFFFF;
+  --color-muted: #F9F9F9;
+  --color-purple: #8B66A9;
+
+  /* Typography */
+  --font-sans: 'Inter', sans-serif;
+  --font-raleway: 'Raleway', sans-serif;
+}
+
+@theme {
+  --color-primary: #DEA43E;
+  --color-secondary: #1A1A1A;
+  --color-gold: #DEA43E;
+  --color-black: #1A1A1A;
+  --color-white: #FFFFFF;
+  --color-background: #FFFFFF;
+  --color-muted: #F9F9F9;
+  --color-purple: #8B66A9;
+  --font-sans: 'Inter', sans-serif;
+  --font-raleway: 'Raleway', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-secondary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6, p, ul, ol, li {
+  margin: 0;
+}
+
+@layer components {
+  .heading-brand {
+    color: var(--color-purple);
+    font-family: var(--font-raleway), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .input-base {
+    width: 100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    background: white;
+    outline: none;
+  }
+
+  .input-base:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 2px rgb(222 164 62 / 0.2);
+  }
+}
