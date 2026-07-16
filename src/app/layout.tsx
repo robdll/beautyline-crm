@@ -21,12 +21,22 @@ export const metadata: Metadata = {
   },
   description: 'Gestionale prenotazioni per centri estetici.',
   icons: {
-    icon: '/images/logo-bl.png',
+    icon: '/icons/icon-192.png',
+    apple: '/icons/apple-touch-icon.png',
+  },
+  appleWebApp: {
+    capable: true,
+    title: 'BeautyLine',
+    statusBarStyle: 'default',
   },
   robots: {
     index: false,
     follow: false,
   },
+};
+
+export const viewport = {
+  themeColor: '#1A1A1A',
 };
 
 export default function RootLayout({
